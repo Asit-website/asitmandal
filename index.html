@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asit Mandal | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">AM</div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="theme-toggle" aria-label="Toggle theme">
+                <span class="theme-toggle-icon">☾</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero reveal reveal-visible">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="hero-pill">Portfolio of <span>Asit Mandal</span></p>
+                    <h1>
+                        <span id="typewriter"></span>
+                        <span class="typewriter-cursor">|</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        I’m a dedicated Frontend & Backend Developer with 3+ years of experience crafting responsive interfaces and powerful backend systems.  <br> <br>My focus is on performance, clean architecture, API integrations and delivering products that feel smooth and intuitive for users.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn primary">View Projects</a>
+                        <a href="#contact" class="btn ghost">Contact Me</a>
+                        <a href="Asit_Mandal_CV (3).pdf" class="btn ghost" download>Download Resume</a>
+                    </div>
+                    <!-- <div class="hero-meta">
+                        <span>Front-end Development</span>
+                        <span>UI Design</span>
+                        <span>Responsive Layouts</span>
+                    </div> -->
+                </div>
+                <div class="hero-card">
+                    <div class="hero-avatar">
+                        <div class="circle large"></div>
+                        <div class="orbit">
+                            <div class="circle small"></div>
+                        </div>
+                        <div class="avatar-initials">AM</div>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Passion</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section reveal" data-reveal>
+            <div class="container section-grid">
+                <div>
+                    <h2>About Me</h2>
+                    <p>
+                        I am <strong>Asit Mandal</strong>, a full stack web developer who loves
+                        crafting smooth, visually appealing digital experiences. I enjoy turning
+                        ideas into real products using clean code and modern design.
+                    </p>
+                    <p>
+                        I focus on responsive layouts, accessibility, and performance. I like
+                        experimenting with new UI patterns and micro-interactions that make
+                        websites feel alive.
+                    </p>
+                </div>
+                <div class="about-cards">
+                    <div class="about-card reveal reveal-delay-1" data-reveal>
+                        <h3>What I Do</h3>
+                        <ul>
+                            <li>Pixel-perfect UI development</li>
+                            <li>Responsive web design</li>
+                            <li>Interactive animations</li>
+                        </ul>
+                    </div>
+                    <div class="about-card">
+                        <h3>Tech Stack</h3>
+                        <ul>
+                            <li>HTML5 / CSS3 / JavaScript</li>
+                            <li>Modern CSS (Flexbox, Grid)</li>
+                            <li>Basic UI/UX principles</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section section-alt reveal" data-reveal>
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card reveal reveal-delay-1" data-reveal>
+                        <h3>Frontend</h3>
+                        <div class="tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Responsive Design</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Backend</h3>
+                        <div class="tags">
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>Laravel</span>
+                            <span>MongoDB</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Tools</h3>
+                        <div class="tags">
+                            <span>VS Code</span>
+                            <span>Git</span>
+                            <span>Figma (basic)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section reveal" data-reveal>
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-grid">
+                    <article class="project-card reveal reveal-delay-1" data-reveal>
+                        <div class="project-badge">E‑commerce</div>
+                        <h3>ORAT Store</h3>
+                        <p>
+                            E‑commerce website for ORAT with modern product listing and smooth
+                            shopping experience.
+                        </p>
+                        <div class="project-meta">
+                            <span><a href="https://orat.in" target="_blank" rel="noreferrer">orat.in</a></span>
+                            <span>Frontend</span>
+                            <span>Backend</span>
+                        </div>
+                    </article>
+                    <article class="project-card reveal reveal-delay-2" data-reveal>
+                        <div class="project-badge">E‑commerce</div>
+                        <h3>SCCHS Shop</h3>
+                        <p>
+                            Online store for SCCHS with secure checkout and responsive design
+                            for all devices.
+                        </p>
+                        <div class="project-meta">
+                            <span><a href="https://scchs.org" target="_blank" rel="noreferrer">scchs.org</a></span>
+                            <span>Full‑stack</span>
+                        </div>
+                    </article>
+                    <article class="project-card reveal reveal-delay-3" data-reveal>
+                        <div class="project-badge">CRM</div>
+                        <h3>KDS CRM</h3>
+                        <p>
+                            Web‑based CRM for managing customers, leads and daily tasks with a
+                            clean dashboard UI.
+                        </p>
+                        <div class="project-meta">
+                            <span><a href="https://app.kds.crm" target="_blank" rel="noreferrer">app.kds.crm</a></span>
+                            <span>CRM</span>
+                        </div>
+                    </article>
+                    <article class="project-card reveal reveal-delay-3" data-reveal>
+                        <div class="project-badge">Industry</div>
+                        <h3>Dolibo Instrumentation</h3>
+                        <p>
+                            Website for electrical instrumentation solutions, showcasing
+                            services and technical details.
+                        </p>
+                        <div class="project-meta">
+                            <span><a href="https://test.dolibo.com" target="_blank" rel="noreferrer">test.dolibo.com</a></span>
+                            <span>Electrical</span>
+                        </div>
+                    </article>
+                    <article class="project-card reveal reveal-delay-3" data-reveal>
+                        <div class="project-badge">Music</div>
+                        <h3>SL Music Management</h3>
+                        <p>
+                            Music management web app for organizing artists, tracks and
+                            playlists with an easy-to-use interface.
+                        </p>
+                        <div class="project-meta">
+                            <span><a href="https://uat.slmusic.org" target="_blank" rel="noreferrer">uat.slmusic.org</a></span>
+                            <span>Music Management</span>
+                        </div>
+                    </article>
+                    <article class="project-card reveal reveal-delay-3" data-reveal>
+                        <div class="project-badge">E‑commerce</div>
+                        <h3>Instacertify Platform</h3>
+                        <p>
+                            E‑commerce and content platform with blog management and a
+                            custom editor for creating and managing certificates and posts.
+                        </p>
+                        <div class="project-meta">
+                            <span><a href="https://instacertify.com" target="_blank" rel="noreferrer">instacertify.com</a></span>
+                            <span>E‑commerce</span>
+                            <span>Blog & Editor</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-alt reveal" data-reveal>
+            <div class="container contact-grid">
+                <div>
+                    <h2>Contact</h2>
+                    <p>
+                        Interested in working together or want to say hello? Feel free to
+                        contact me.
+                    </p>
+                    <ul class="contact-list">
+                        <li><strong>Email:</strong> asitmandal492@gmail.com</li>
+                        <li><strong>Location:</strong> Dhanbad, Jharkhand, India</li>
+                    </ul>
+                </div>
+                <form class="contact-form reveal reveal-delay-1" data-reveal onsubmit="event.preventDefault(); alert('Thank you for your message!');">
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input id="name" type="text" placeholder="Your name" required />
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" placeholder="your@email.com" required />
+                    </div>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary full">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© <span id="year"></span> Asit Mandal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        ↑
+    </button>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const navbar = document.querySelector('.navbar');
+        const revealElements = document.querySelectorAll('[data-reveal]');
+        const themeToggle = document.querySelector('.theme-toggle');
+        const themeToggleIcon = document.querySelector('.theme-toggle-icon');
+
+        const observer = new IntersectionObserver(
+            entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('reveal-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            {
+                threshold: 0.18,
+                rootMargin: '0px 0px -40px 0px'
+            }
+        );
+
+        revealElements.forEach(el => observer.observe(el));
+
+        const storedTheme = localStorage.getItem('theme');
+        if (storedTheme === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+            themeToggleIcon.textContent = '☼';
+        }
+
+        themeToggle.addEventListener('click', () => {
+            const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+            if (isLight) {
+                document.documentElement.removeAttribute('data-theme');
+                localStorage.setItem('theme', 'dark');
+                themeToggleIcon.textContent = '☾';
+            } else {
+                document.documentElement.setAttribute('data-theme', 'light');
+                localStorage.setItem('theme', 'light');
+                themeToggleIcon.textContent = '☼';
+            }
+        });
+
+        const backToTopBtn = document.querySelector('.back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
+            if (window.scrollY > 280) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        const typewriterTarget = document.getElementById('typewriter');
+        const phrases = [
+            'Creative Web Developer',
+            'Backend Developer',
+            'Creative Web Designer',
+            'Front-end Developer'
+        ];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let deleting = false;
+
+        function typeLoop() {
+            const currentPhrase = phrases[phraseIndex];
+            if (!deleting) {
+                typewriterTarget.textContent = currentPhrase.slice(0, charIndex + 1);
+                charIndex++;
+                if (charIndex === currentPhrase.length) {
+                    deleting = true;
+                    setTimeout(typeLoop, 1400);
+                    return;
+                }
+            } else {
+                typewriterTarget.textContent = currentPhrase.slice(0, charIndex - 1);
+                charIndex--;
+                if (charIndex === 0) {
+                    deleting = false;
+                    phraseIndex = (phraseIndex + 1) % phrases.length;
+                }
+            }
+
+            const delay = deleting ? 70 : 110;
+            setTimeout(typeLoop, delay);
+        }
+
+        typeLoop();
+    </script>
+</body>
+</html>
